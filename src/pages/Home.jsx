@@ -34,10 +34,10 @@ const Home = () => {
     <div className="min-h-screen flex items-center justify-center bg-blue-50 p-4">
       <div className="bg-white p-8 rounded-lg shadow-lg w-full max-w-md">
         <h1 className="text-3xl font-bold text-center mb-2">
-          Sales Dashboard
+          Dashboard
         </h1>
         <p className="text-center text-gray-600 mb-6">
-          Multi-Tenant SaaS Platform
+          Multi-Tenant Platform
         </p>
 
         <form onSubmit={handleSubmit} className="space-y-6">
@@ -91,10 +91,7 @@ const Home = () => {
           </button>
         </form>
 
-        <p className="text-xs text-gray-500 text-center mt-6">
-          This page works like a mock login screen for selecting
-          organization and role.
-        </p>
+        
       </div>
     </div>
   );

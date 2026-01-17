@@ -58,7 +58,6 @@ const LeadsTable = () => {
         </span>
       </div>
 
-      
       {filteredLeads.length === 0 ? (
         <div className="text-center py-12 bg-gray-50 rounded-lg border">
           <p className="text-gray-500">No leads found</p>
@@ -97,7 +96,7 @@ const LeadsTable = () => {
                           handleStatusChange(lead.id, e.target.value)
                         }
                         className={`px-3 py-1 rounded-full text-xs font-semibold ${getStatusColor(
-                          lead.status
+                          lead.status,
                         )}`}
                       >
                         {LEAD_STATUSES.map((status) => (
@@ -107,12 +106,11 @@ const LeadsTable = () => {
                         ))}
                       </select>
                     ) : (
-                     <span
-  className={`inline-flex items-center justify-center w-24 px-2 py-1 rounded-full text-xs font-semibold ${getStatusColor(
-    lead.status
-  )}`}
->
-
+                      <span
+                        className={`inline-flex items-center justify-center w-24 px-2 py-1 rounded-full text-xs font-semibold ${getStatusColor(
+                          lead.status,
+                        )}`}
+                      >
                         {lead.status}
                       </span>
                     )}
